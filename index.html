@@ -178,7 +178,18 @@
 
  
 
-        
+       
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const item = document.getElementById(id);
+
+  if (item instanceof HTMLDetailsElement) {
+    item.open = true;
+    item.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+});
+</script> 
 
 </body>
 </html>
