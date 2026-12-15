@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">    <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta property="og:title" content="Appamāṇa Buddhist Community- Events, About, Support">
 <meta property="og:site_name" content="Appamāṇa Buddhist Community">
 <meta property="og:type" content="website">
@@ -23,11 +22,11 @@
 
     <title>Appamāṇa Buddhist Community</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-<link href="style.css" rel="stylesheet" >
-
+<link href="custom.scss" rel="stylesheet" >
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script async src="https://tally.so/widgets/embed.js"></script>
 
-
+         
 </head>
 <body class="container" style="background-color: light-dark(#F9F6DE, #b88a43);">
     <div class="px-4 py-8 mt-12 text-center">
@@ -44,7 +43,7 @@
     </div>
     <div class="text-left mx-auto col-12 sm:col-8 mb-12">
     <div class="accordion mb-12">
-      <details class="accordion-item" name="accordionExample">
+      <details class="accordion-item" name="eventsSchedule">
         <summary class="accordion-header">
           Schedule and Upcoming Events
           <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
@@ -68,7 +67,7 @@
           <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Australia%2FSydney&showPrint=0&showCalendars=0&showTitle=0&showTz=0&showTabs=0&src=cmlsYzM1b2xwb3VvY2lpbTljNjRha3JoM2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%237d5e3b" style="border:solid 1px #777" width="700" height="550" frameborder="0" scrolling="no"></iframe>
         </div>
       </details>
-      <details class="accordion-item" name="accordionExample">
+      <details class="accordion-item" name="vihara" id="vihara">
         <summary class="accordion-header">
           Appamāṇa Vihāra Project
           <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
@@ -105,7 +104,7 @@
         </div>
       </details>
 
-      <details class="accordion-item" name="accordionExample">
+      <details class="accordion-item" name="lunchDana" id="lunchDana">
         <summary class="accordion-header">
           Offering lunch dāna
           <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
@@ -125,8 +124,29 @@
       </details>
 
 
+<details class="accordion-item"  name="OtherSupport"  id="OtherSupport">
+        <summary class="accordion-header">
+          Other ways to support
+          <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+        </summary>
+        <div class="accordion-body">
+          <h3>Become a member</h3>
+          <p><strong>Becoming a <em>foundation member</em> shows your support, and costs nothing!</strong></p>
+          <p>Membership to Appamāna Buddhist Community is open to anyone who supports the objectives of Community and wishes to keep the 5 precepts. By becoming a member you:
+          <ul>
+            <li>Recieve excellent kamma for supporting the sharing of the Dhamma,</li>
+            <li>help create fun, creative and inclusive spaces to practice the Buddha's teachings,</li>
+            <li>have first priority at any retreat events run by the Community,</li>
+            <li>have voting rights at the AGM, and the opportunity to be part of the ABC Committee.</li>
+          </ul>
+            <figcaption class="figure-caption">All memberships are subject to approval by the committee. Memberships last for a period of two years.</figcaption>
+          </p>
+          <a class="btn theme-primary btn-solid btn-styled" href="https://appamana.tidyhq.com/public/membership_levels/42306f823b82" target="_blank">Join Now (Free)</a>
+        </div>
+      </details>
 
-      <details class="accordion-item" name="accordionExample">
+
+      <details class="accordion-item" name="aboutVP">
         <summary class="accordion-header">
           About Venerable Pasanna
           <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
@@ -154,5 +174,11 @@
 
 
     </div>
+
+
+ 
+
+        
+
 </body>
 </html>
